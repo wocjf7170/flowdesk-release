@@ -240,6 +240,7 @@
     header.hero {
       position: relative;
       overflow: hidden;
+      scroll-margin-top: 62px;
       background: linear-gradient(180deg, rgba(255, 249, 236, 0.58) 0%, rgba(252, 245, 231, 0.16) 100%);
       border-bottom: 1px solid var(--line);
     }
@@ -1033,7 +1034,7 @@
   </nav>
 
 <!-- ═══════════ 1. 히어로 (핵심 소개 + 버튼 + 영상) ═══════════ -->
-<header class="hero">
+<header class="hero" id="download">
   <div class="wrap hero-grid">
     <div>
       <span class="hero-badge">
@@ -1042,7 +1043,7 @@
       </span>
       <h1 data-i18n="h1">달력을 꾸미고,<br><b>일정을 정리해요.</b></h1>
       <p class="sub" data-i18n="sub">스티커·테마·도장으로 달력을 꾸미고, 할 일 체크와 구글 캘린더 연동을 한 화면에서 관리하세요.</p>
-      <div class="btns" id="download">
+      <div class="btns">
         <a class="btn primary js-dl-win" target="_blank" rel="noopener" data-i18n="dlWin" href="https://apps.microsoft.com/detail/9n9rjdmv11tb?hl=ko-KR&amp;gl=KR">Windows 다운로드</a>
         <button class="btn ghost js-open-mac" type="button" data-i18n="dlMac">Mac 다운로드</button>
         <a class="btn ghost" href="./app/" data-i18n="tryWeb">웹에서 체험</a>
